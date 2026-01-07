@@ -1,6 +1,7 @@
 # Ros2UnityWeb
 
-本项目提供了一个Unity WebGL插件，用于实现Unity Web端与ROS（机器人操作系统）之间的通信。由于浏览器环境限制，无法直接使用TCP协议，本插件通过[roslibjs](https://github.com/RobotWebTools/roslibjs)库并借助Unity Plugin实现WebSocket通信。
+本仓库提供了一个Unity WebGL插件，用于实现Unity Web端与ROS（机器人操作系统）之间的通信。
+由于浏览器环境限制，无法直接使用TCP协议，本插件通过[roslibjs](https://github.com/RobotWebTools/roslibjs)库并借助Unity Plugin实现WebSocket通信。
 
 ## 项目背景
 

@@ -15,18 +15,20 @@
 ## 目录结构
 
 ```
-Ros2UnityWeb/Assert/
-├── Plugins/
-│   ├── JS.jslib              # Unity Native Plugin JavaScript桥接层
-│   └── roslib.min.js         # roslibjs库（用于浏览器端ROS通信）
-├── RosConnector.cs           # 主连接器类，管理ROS连接和话题订阅
-├── RosPublisher.cs           # 消息发布类，用于向ROS发送消息
-├── SubscriberObject.cs       # ROS消息类型定义和序列化
-├── SubscribeUavInfo.cs       # UAV（无人机）状态订阅处理器
-├── SubscribeUgvInfo.cs       # UGV（无人车）状态订阅处理器
-├── SubscribeMesh.cs          # 网格数据订阅处理器
-├── SubscribePanel.cs         # 面板更新订阅处理器
-├── SubscribePerformanceInfo.cs # 性能指标订阅处理器
+Ros2UnityWeb/
+├── Assert/
+│   ├── Plugins/
+│   │   ├── JS.jslib              # Unity Native Plugin JavaScript桥接层
+│   │   └── roslib.min.js         # roslibjs库（用于浏览器端ROS通信）
+│   ├── RosConnector.cs           # 主连接器类，管理ROS连接和话题订阅
+│   ├── RosPublisher.cs           # 消息发布类，用于向ROS发送消息
+│   ├── RosPublisherObject.cs     # 发布消息类型定义
+│   ├── SubscriberObject.cs       # ROS消息类型定义和序列化
+│   ├── SubscribeUavInfo.cs       # UAV（无人机）状态订阅处理器
+│   ├── SubscribeUgvInfo.cs       # UGV（无人车）状态订阅处理器
+│   ├── SubscribeMesh.cs          # 网格数据订阅处理器
+│   ├── SubscribePanel.cs         # 面板更新订阅处理器
+│   ├── SubscribePerformanceInfo.cs # 性能指标订阅处理器
 └── Readme.md                 # 本文档
 ```
 
@@ -266,9 +268,4 @@ carPose.pose.pose.position.z = -0.1;
 ## 相关依赖
 
 - [roslibjs](https://github.com/RobotWebTools/roslibjs) - 浏览器端ROS客户端库
-
-## 许可证
-
-本代码仅供技术学习和参考使用。
-
 
